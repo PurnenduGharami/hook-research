@@ -1,0 +1,10 @@
+# Raw third-party swipe-file screenshots (excluded for copyright & repo cleanliness)
+04 — Raw Swipe Files (105 Screenshots)/
+04*Raw Swipe Files*/
+
+# OS & Office temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
