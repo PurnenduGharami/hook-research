@@ -106,5 +106,3 @@ This research builds on public breakout analyses and swipe files shared by gener
 - **ryangrowthh** — 50 X hooks swipe file
 - **TonyChanBuilds** — 50 X hooks swipe file & view benchmarks
 - **Denys Cherednychenko (`Denche2005`)** — 7 scroll-stopping X hook rules
-
-*Note on uncredited source graphics:* Four swipe-file decks in the original raw archive (the 55 AI/GTM accounts study, the 15 Hook Principle cards, the Viral Hook Tier List, and the 50 Short-Form Hooks sheet) had no visible author handle on the source images. If one of those is yours, please open an issue or pull request so proper credit can be added.
